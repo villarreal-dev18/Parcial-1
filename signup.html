@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up | noticias</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Noticias</a></li>
+                <li><a href="admin.html">Admin</a></li>
+                <li><a href="signup.html">Sign up</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <div class="buscador">
+                <form action="">
+                <input type="text" placeholder="Search">
+            </form>
+            <button>Search</button>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <h1>Ingresa los datos para registrarse</h1>
+        <form action="">
+            <div>
+                <div>
+                <label for="username">Nombre</label>
+                <input type="text" id="username" name="username" required>
+                </div>
+                <div>
+                    <label for="username">Apellido</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                <div>
+                    <label for="email">email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div>
+                    <label for="telefono">telefono</label>
+                    <input type="text" id="telefono" name="telefono" required>
+                </div>
+            </div>
+            <div>
+                <div>
+                    <label for="Estrato">Estrato</label>
+                    <input type="number" id="Estrato" name="Estrato" required>
+                </div>
+                <div>
+                    <label for="fecha_nacimiento">Fecha de nacimiento</label>
+                    <input type="date" id="fecha_nacimiento" name="fecha_nacimiento" required>
+                </div>
+                <div>
+                    <label for="grupo_sanguineo">Grupo Sanguíneo</label>
+                    <select id="grupo_sanguineo" name="grupo_sanguineo" required>
+                        <option value="A+">A+</option>
+                        <option value="A-">A-</option>
+                        <option value="B+">B+</option>
+                        <option value="B-">B-</option>
+                        <option value="AB+">AB+</option>
+                        <option value="AB-">AB-</option>
+                        <option value="O+">O+</option>
+                        <option value="O-">O-</option>
+                    </select>
+                </div>
+                <div>
+                    <div>
+                        <label for="Genero">Género</label>
+                        <input type="radio" id="Genero" name="Genero">
+                        <label for="Genero">Masculino</label>
+                        <input type="radio" id="Genero" name="Genero">
+                        <label for="Genero">Femenino</label>
+                    </div>
+                    <div>
+                        <label for="Genero">Actividades Favoritas</label>
+                        <input type="checkbox" id="Genero" name="Genero">
+                        <label for="Genero">Futbol</label>
+                        <input type="checkbox" id="" name="Genero">
+                        <label for="Genero">Voleibol</label>
+                        <input type="checkbox" id="" name="Genero">
+                        <label for="Genero">Ciclismo</label>
+                        <input type="checkbox" id="" name="Genero">
+                        <label for="Genero">baloncesto</label>
+                    </div>
+                </div>
+                <div>
+                    <button class="btn-register" type="submit">Registrarse</button>
+                    <button class="btn-cancelar" type="reset">Cancelar</button>
+                </div>
+            </div>
+        </form>
+    </main>
+</body>
+</html>

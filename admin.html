@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin | noticias</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Noticias</a></li>
+                <li><a href="admin.html">Admin</a></li>
+                <li><a href="signup.html">Sign up</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <div class="buscador">
+                <form action="">
+                <input type="text" placeholder="Search">
+            </form>
+            <button>Search</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="form">
+            <form action="">
+            <h1>Por favor ingrese sus credenciales para acceder al sistema</h1>
+            <label for="username">Usuario
+                <input type="text" id="username" name="username">
+            </label>
+            <label for="password">Clave
+                <input type="password" id="password" name="password">
+            </label>
+            <div class="btn-container">
+                <button class="btn-admin" type="submit">Log in</button>
+                <button class="btn-admin" type="submit">Sign up</button>
+                <button class="btn-admin" href="index.html" type="submit">Cancelar</button>
+            </div>
+        </form>
+        </div>
+    </main>
+</body>
+</html>
